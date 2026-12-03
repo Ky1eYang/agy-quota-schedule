@@ -1,0 +1,43 @@
+{
+  "agy-quota-schedule": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 scripts/quota_gate.py pre-invocation",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 scripts/quota_gate.py pre-tool-use",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "schedule",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 scripts/quota_gate.py post-tool-use",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 scripts/quota_gate.py stop",
+        "timeout": 5
+      }
+    ]
+  }
+}
