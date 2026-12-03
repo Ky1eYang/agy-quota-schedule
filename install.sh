@@ -6,7 +6,7 @@
 
 set -euo pipefail
 
-REPO="${AGY_QUOTA_REPO:-YOUR_GITHUB_USER/agy-quota-schedule}"
+REPO="${AGY_QUOTA_REPO:-Ky1eYang/agy-quota-schedule}"
 BRANCH="${AGY_QUOTA_BRANCH:-main}"
 PLUGIN_NAME="agy-quota-schedule"
 PLUGIN_DIR="$HOME/.gemini/config/plugins/$PLUGIN_NAME"

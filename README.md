@@ -7,21 +7,21 @@
 **Windows (PowerShell):**
 
 ```powershell
-irm https://raw.githubusercontent.com/YOUR_GITHUB_USER/agy-quota-schedule/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Ky1eYang/agy-quota-schedule/main/install.ps1 | iex
 ```
 
 **Linux / macOS:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USER/agy-quota-schedule/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Ky1eYang/agy-quota-schedule/main/install.sh | bash
 ```
 
-> 上传到你的 GitHub 仓库前，将 `install.ps1`、`install.sh`、`plugin.json` 与 `README.md` 中的 `YOUR_GITHUB_USER/agy-quota-schedule` 替换为你的仓库路径即可。
+> 如需从 Fork 仓库或自定义分支安装，可通过环境变量 `AGY_QUOTA_REPO` / `AGY_QUOTA_BRANCH` 覆盖默认仓库与分支。
 
 ## 卸载
 
 - Windows: 下载 `install.ps1` 后运行 `.\install.ps1 -Uninstall`
-- Linux / macOS: `curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USER/agy-quota-schedule/main/install.sh | bash -s -- --uninstall`
+- Linux / macOS: `curl -fsSL https://raw.githubusercontent.com/Ky1eYang/agy-quota-schedule/main/install.sh | bash -s -- --uninstall`
 
 ## 环境变量调优
 
@@ -30,3 +30,7 @@ curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USER/agy-quota-schedule
 - `AGY_QUOTA_BUFFER_SEC`（默认 `45`）：在 `reset_time` 后额外增加的安全缓冲秒数
 - `AGY_QUOTA_STRICT_BLOCK`（默认 `1`）：待定时阶段拦截除 `schedule`/`read_file` 外的工具
 - `AGY_QUOTA_CACHE_DIR`（默认 `~/.cache/agy-quota-gate`）：快照与会话状态缓存目录
+
+## 开源协议
+
+本项目及内置 Skill 基于 [MIT License](./LICENSE) 开源。

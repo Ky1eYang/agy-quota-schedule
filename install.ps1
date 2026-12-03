@@ -7,7 +7,7 @@
     $env:AGY_QUOTA_REPO="yourname/agy-quota-schedule"; irm https://raw.githubusercontent.com/yourname/agy-quota-schedule/main/install.ps1 | iex
 #>
 param(
-    [string]$Repo   = $(if ($env:AGY_QUOTA_REPO)   { $env:AGY_QUOTA_REPO }   else { "YOUR_GITHUB_USER/agy-quota-schedule" }),
+    [string]$Repo   = $(if ($env:AGY_QUOTA_REPO)   { $env:AGY_QUOTA_REPO }   else { "Ky1eYang/agy-quota-schedule" }),
     [string]$Branch = $(if ($env:AGY_QUOTA_BRANCH) { $env:AGY_QUOTA_BRANCH } else { "main" }),
     [switch]$Uninstall
 )

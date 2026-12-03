@@ -4,7 +4,7 @@
   "displayName": "Quota Gate & Auto-Schedule",
   "version": "1.0.0",
   "description": "Automatically summarizes progress and schedules a non-blocking wake-up timer when the Antigravity 5-hour quota drops below threshold.",
-  "repository": "https://github.com/YOUR_GITHUB_USER/agy-quota-schedule",
+  "repository": "https://github.com/Ky1eYang/agy-quota-schedule",
   "suggestedPrompts": [
     "/quota-status 检查当前 5 小时配额缓存与守卫状态"
   ]
